@@ -1,1 +1,12 @@
 name,ip,type,category
+PC-01,999.999.1.1,PC,Pc
+Test-PC-Edited,192.168.1.250,PC,office
+Test-PC,192.168.1.50,PC,Office
+Test-Duplicate,192.168.1.80,PC,Office
+Test-Router,192.168.1.81,PC,Office
+Router-01,192.168.1.220,Router,Office
+pc-05,192.168.1.150,PC,office1
+Test-PC-5,192.168.1.145,PC,PC-5
+Test-PC-06,192.168.1.195,PC,Office
+Test-PC-07,192.168.1.87,PC,Office
+Test-PC-09,192.168.1.94,PC,Office

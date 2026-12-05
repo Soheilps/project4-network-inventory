@@ -1,66 +1,85 @@
 # Network Inventory Manager
 
-A Python-based network inventory management tool that helps organize and manage network devices using a CSV file.
+A Python-based application for managing network devices through both a Command-Line Interface (CLI) and a Graphical User Interface (GUI).
 
 ## Features
 
-- Register new network devices
-- Display all registered devices
-- Search for devices by name
-- Delete devices
+### CLI
+- Add network devices
+- View all registered devices
+- Search devices by name or IP
 - Edit device information
+- Delete devices
 - Display network statistics
-- Validate IP addresses
-- Prevent duplicate device names and IP addresses
-- Save device information in a CSV file
-- Load and manage device records
+
+### GUI
+- User-friendly graphical interface
+- Add, view, search, edit, and delete devices
+- IP address validation
+- Duplicate device prevention
+- Automatic CSV data storage
+- Automatic form clearing after successful registration
 
 ## Supported Device Types
-
 - PC
 - Router
 - Switch
 - Server
 
-## Technologies Used
-
+## Technologies
 - Python
+- CustomTkinter
 - CSV
 - ipaddress
 - pathlib
+- Git & GitHub
+
+## Requirements
+- Python 3.11 or newer
+- CustomTkinter
+
+Install the GUI dependency:
+
+```bash
+python -m pip install customtkinter
+```
+
+## How to Run
+
+### Command-Line Version
+```bash
+python network_inventory.py
+```
+
+### Graphical Version
+```bash
+python gui.py
+```
+
+## Data Storage
+
+Device information is stored locally in `devices.csv`.
+
+CSV fields:
+- name
+- ip
+- type
+- category
 
 ## Project Structure
 
 ```text
 Project_04_Network_Inventory/
-│
 ├── network_inventory.py
+├── gui.py
 ├── devices.csv
-├── network_inventory_backup.py
-└── README.md
+├── README.md
+└── network_inventory_backup.py
 ```
 
-## How to Run
+## Disclaimer
 
-1. Make sure Python is installed.
-2. Clone or download this repository.
-3. Open the project folder.
-4. Run the following command:
-
-```bash
-python network_inventory.py
-```
-
-5. Follow the interactive menu.
-
-## Data Storage
-
-Device information is stored in `devices.csv`.
-
-## Project Purpose
-
-This project was created to practice Python programming, file handling, data validation, and basic network inventory management.
+This project is developed for educational purposes and basic network inventory management.
 
 ## Author
-
-Created as a Python and IT learning project.
+Soheil
